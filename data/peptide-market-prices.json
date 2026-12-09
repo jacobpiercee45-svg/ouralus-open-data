@@ -1,0 +1,463 @@
+{
+  "name": "What US research peptide stores charge, by compound and vial size",
+  "description": "The lowest and middle offer for every vial size of every compound a public price tracker covers, with the number of offers behind each figure. Offer prices and offer counts are copied from the tracker on the read date. Per-mg figures are computed from them. No store is named: the file publishes what the market charges, not a ranking of sellers.",
+  "source": "https://ouralus.com/research/guides/peptide-prices-per-mg/",
+  "license": "https://ouralus.com/terms/",
+  "attribution": "Ouralus, What US research peptide stores charge, by compound and vial size",
+  "disclosure": "Ouralus sells research peptides, so we are one of the stores these offers come from. Our own prices are published on our catalogue and on the source page, not in this file.",
+  "updated": "2026-12-08",
+  "counts": {
+    "compounds": 11,
+    "vial_sizes": 38,
+    "offers_counted": 1444
+  },
+  "fields": {
+    "compound": "The compound, as searchers write it.",
+    "vial_mg": "Vial size in milligrams.",
+    "offers_counted": "How many in-stock offers the tracker counted for that size.",
+    "lowest_offer_usd": "The lowest in-stock offer the tracker listed, in US dollars.",
+    "median_offer_usd": "The middle offer the tracker listed, in US dollars.",
+    "lowest_usd_per_mg": "lowest_offer_usd divided by vial_mg. Computed here.",
+    "median_usd_per_mg": "median_offer_usd divided by vial_mg. Computed here.",
+    "stores_tracked": "How many stores the tracker covered for that compound.",
+    "read_date": "The date on the copy of the source we actually read. Never rounded forward."
+  },
+  "compounds": [
+    {
+      "compound": "Retatrutide",
+      "stores_tracked": 33,
+      "read_date": "2026-12-08",
+      "source": {
+        "label": "Peptigrity retatrutide price tracker",
+        "href": "https://peptigrity.com/prices/retatrutide"
+      },
+      "guide": "https://ouralus.com/research/buying/retatrutide/",
+      "sizes": [
+        {
+          "vial_mg": 5,
+          "offers_counted": 8,
+          "lowest_offer_usd": 20,
+          "median_offer_usd": 69.5,
+          "lowest_usd_per_mg": 4,
+          "median_usd_per_mg": 13.9
+        },
+        {
+          "vial_mg": 10,
+          "offers_counted": 27,
+          "lowest_offer_usd": 35,
+          "median_offer_usd": 89.99,
+          "lowest_usd_per_mg": 3.5,
+          "median_usd_per_mg": 9
+        },
+        {
+          "vial_mg": 15,
+          "offers_counted": 8,
+          "lowest_offer_usd": 72.95,
+          "median_offer_usd": 122.5,
+          "lowest_usd_per_mg": 4.86,
+          "median_usd_per_mg": 8.17
+        },
+        {
+          "vial_mg": 20,
+          "offers_counted": 21,
+          "lowest_offer_usd": 60,
+          "median_offer_usd": 140,
+          "lowest_usd_per_mg": 3,
+          "median_usd_per_mg": 7
+        },
+        {
+          "vial_mg": 30,
+          "offers_counted": 17,
+          "lowest_offer_usd": 109.95,
+          "median_offer_usd": 195,
+          "lowest_usd_per_mg": 3.67,
+          "median_usd_per_mg": 6.5
+        },
+        {
+          "vial_mg": 40,
+          "offers_counted": 6,
+          "lowest_offer_usd": 95,
+          "median_offer_usd": 174.99,
+          "lowest_usd_per_mg": 2.38,
+          "median_usd_per_mg": 4.37
+        },
+        {
+          "vial_mg": 50,
+          "offers_counted": 3,
+          "lowest_offer_usd": 199.99,
+          "median_offer_usd": 248,
+          "lowest_usd_per_mg": 4,
+          "median_usd_per_mg": 4.96
+        },
+        {
+          "vial_mg": 60,
+          "offers_counted": 10,
+          "lowest_offer_usd": 159.95,
+          "median_offer_usd": 264,
+          "lowest_usd_per_mg": 2.67,
+          "median_usd_per_mg": 4.4
+        }
+      ]
+    },
+    {
+      "compound": "BPC-157",
+      "stores_tracked": 116,
+      "read_date": "2026-12-08",
+      "source": {
+        "label": "Peptigrity BPC-157 price tracker",
+        "href": "https://peptigrity.com/prices/bpc-157"
+      },
+      "guide": "https://ouralus.com/research/buying/bpc-157/",
+      "sizes": [
+        {
+          "vial_mg": 5,
+          "offers_counted": 50,
+          "lowest_offer_usd": 12.49,
+          "median_offer_usd": 35,
+          "lowest_usd_per_mg": 2.5,
+          "median_usd_per_mg": 7
+        },
+        {
+          "vial_mg": 10,
+          "offers_counted": 111,
+          "lowest_offer_usd": 20,
+          "median_offer_usd": 50,
+          "lowest_usd_per_mg": 2,
+          "median_usd_per_mg": 5
+        },
+        {
+          "vial_mg": 20,
+          "offers_counted": 23,
+          "lowest_offer_usd": 30,
+          "median_offer_usd": 79.99,
+          "lowest_usd_per_mg": 1.5,
+          "median_usd_per_mg": 4
+        }
+      ]
+    },
+    {
+      "compound": "TB-500",
+      "stores_tracked": 85,
+      "read_date": "2026-12-08",
+      "source": {
+        "label": "Peptigrity TB-500 price tracker",
+        "href": "https://peptigrity.com/prices/tb-500"
+      },
+      "guide": "https://ouralus.com/research/buying/tb-500/",
+      "sizes": [
+        {
+          "vial_mg": 5,
+          "offers_counted": 23,
+          "lowest_offer_usd": 14,
+          "median_offer_usd": 44.97,
+          "lowest_usd_per_mg": 2.8,
+          "median_usd_per_mg": 8.99
+        },
+        {
+          "vial_mg": 10,
+          "offers_counted": 81,
+          "lowest_offer_usd": 24,
+          "median_offer_usd": 59.85,
+          "lowest_usd_per_mg": 2.4,
+          "median_usd_per_mg": 5.99
+        },
+        {
+          "vial_mg": 20,
+          "offers_counted": 5,
+          "lowest_offer_usd": 79.99,
+          "median_offer_usd": 99.99,
+          "lowest_usd_per_mg": 4,
+          "median_usd_per_mg": 5
+        }
+      ]
+    },
+    {
+      "compound": "MOTS-c",
+      "stores_tracked": 114,
+      "read_date": "2026-12-08",
+      "source": {
+        "label": "Peptigrity MOTS-c price tracker",
+        "href": "https://peptigrity.com/prices/mots-c"
+      },
+      "guide": "https://ouralus.com/research/buying/mots-c/",
+      "sizes": [
+        {
+          "vial_mg": 10,
+          "offers_counted": 110,
+          "lowest_offer_usd": 18,
+          "median_offer_usd": 49,
+          "lowest_usd_per_mg": 1.8,
+          "median_usd_per_mg": 4.9
+        },
+        {
+          "vial_mg": 20,
+          "offers_counted": 24,
+          "lowest_offer_usd": 39.5,
+          "median_offer_usd": 78.45,
+          "lowest_usd_per_mg": 1.98,
+          "median_usd_per_mg": 3.92
+        },
+        {
+          "vial_mg": 30,
+          "offers_counted": 3,
+          "lowest_offer_usd": 89.99,
+          "median_offer_usd": 89.99,
+          "lowest_usd_per_mg": 3,
+          "median_usd_per_mg": 3
+        },
+        {
+          "vial_mg": 40,
+          "offers_counted": 73,
+          "lowest_offer_usd": 35,
+          "median_offer_usd": 119.5,
+          "lowest_usd_per_mg": 0.88,
+          "median_usd_per_mg": 2.99
+        }
+      ]
+    },
+    {
+      "compound": "GHK-Cu",
+      "stores_tracked": 98,
+      "read_date": "2026-12-08",
+      "source": {
+        "label": "Peptigrity GHK-Cu price tracker",
+        "href": "https://peptigrity.com/prices/ghk-cu"
+      },
+      "guide": "https://ouralus.com/research/buying/ghk-cu/",
+      "sizes": [
+        {
+          "vial_mg": 50,
+          "offers_counted": 59,
+          "lowest_offer_usd": 15,
+          "median_offer_usd": 35,
+          "lowest_usd_per_mg": 0.3,
+          "median_usd_per_mg": 0.7
+        },
+        {
+          "vial_mg": 100,
+          "offers_counted": 79,
+          "lowest_offer_usd": 12,
+          "median_offer_usd": 49.99,
+          "lowest_usd_per_mg": 0.12,
+          "median_usd_per_mg": 0.5
+        }
+      ]
+    },
+    {
+      "compound": "KPV",
+      "stores_tracked": 101,
+      "read_date": "2026-12-08",
+      "source": {
+        "label": "Peptigrity KPV price tracker",
+        "href": "https://peptigrity.com/prices/kpv"
+      },
+      "guide": "https://ouralus.com/research/buying/kpv/",
+      "sizes": [
+        {
+          "vial_mg": 5,
+          "offers_counted": 10,
+          "lowest_offer_usd": 19.99,
+          "median_offer_usd": 45,
+          "lowest_usd_per_mg": 4,
+          "median_usd_per_mg": 9
+        },
+        {
+          "vial_mg": 10,
+          "offers_counted": 92,
+          "lowest_offer_usd": 17.5,
+          "median_offer_usd": 49.99,
+          "lowest_usd_per_mg": 1.75,
+          "median_usd_per_mg": 5
+        },
+        {
+          "vial_mg": 30,
+          "offers_counted": 7,
+          "lowest_offer_usd": 49.99,
+          "median_offer_usd": 79.95,
+          "lowest_usd_per_mg": 1.67,
+          "median_usd_per_mg": 2.67
+        }
+      ]
+    },
+    {
+      "compound": "Epitalon",
+      "stores_tracked": 86,
+      "read_date": "2026-12-08",
+      "source": {
+        "label": "Peptigrity epithalon price tracker",
+        "href": "https://peptigrity.com/prices/epithalon"
+      },
+      "guide": "https://ouralus.com/research/buying/epitalon/",
+      "sizes": [
+        {
+          "vial_mg": 10,
+          "offers_counted": 68,
+          "lowest_offer_usd": 12,
+          "median_offer_usd": 39,
+          "lowest_usd_per_mg": 1.2,
+          "median_usd_per_mg": 3.9
+        },
+        {
+          "vial_mg": 20,
+          "offers_counted": 3,
+          "lowest_offer_usd": 60,
+          "median_offer_usd": 64,
+          "lowest_usd_per_mg": 3,
+          "median_usd_per_mg": 3.2
+        },
+        {
+          "vial_mg": 40,
+          "offers_counted": 4,
+          "lowest_offer_usd": 40,
+          "median_offer_usd": 83.98,
+          "lowest_usd_per_mg": 1,
+          "median_usd_per_mg": 2.1
+        },
+        {
+          "vial_mg": 50,
+          "offers_counted": 37,
+          "lowest_offer_usd": 49.99,
+          "median_offer_usd": 100,
+          "lowest_usd_per_mg": 1,
+          "median_usd_per_mg": 2
+        }
+      ]
+    },
+    {
+      "compound": "Tesamorelin",
+      "stores_tracked": 96,
+      "read_date": "2026-12-06",
+      "source": {
+        "label": "Peptigrity tesamorelin price tracker",
+        "href": "https://peptigrity.com/prices/tesamorelin"
+      },
+      "guide": "https://ouralus.com/research/buying/tesamorelin/",
+      "sizes": [
+        {
+          "vial_mg": 5,
+          "offers_counted": 18,
+          "lowest_offer_usd": 30,
+          "median_offer_usd": 49.99,
+          "lowest_usd_per_mg": 6,
+          "median_usd_per_mg": 10
+        },
+        {
+          "vial_mg": 10,
+          "offers_counted": 86,
+          "lowest_offer_usd": 30,
+          "median_offer_usd": 69.99,
+          "lowest_usd_per_mg": 3,
+          "median_usd_per_mg": 7
+        },
+        {
+          "vial_mg": 20,
+          "offers_counted": 32,
+          "lowest_offer_usd": 50,
+          "median_offer_usd": 109.4,
+          "lowest_usd_per_mg": 2.5,
+          "median_usd_per_mg": 5.47
+        }
+      ]
+    },
+    {
+      "compound": "Semax",
+      "stores_tracked": 93,
+      "read_date": "2026-11-30",
+      "source": {
+        "label": "Peptigrity semax price tracker",
+        "href": "https://peptigrity.com/prices/semax"
+      },
+      "guide": "https://ouralus.com/research/buying/semax/",
+      "sizes": [
+        {
+          "vial_mg": 5,
+          "offers_counted": 13,
+          "lowest_offer_usd": 18.99,
+          "median_offer_usd": 32,
+          "lowest_usd_per_mg": 3.8,
+          "median_usd_per_mg": 6.4
+        },
+        {
+          "vial_mg": 10,
+          "offers_counted": 76,
+          "lowest_offer_usd": 19.24,
+          "median_offer_usd": 42.5,
+          "lowest_usd_per_mg": 1.92,
+          "median_usd_per_mg": 4.25
+        },
+        {
+          "vial_mg": 30,
+          "offers_counted": 8,
+          "lowest_offer_usd": 54.99,
+          "median_offer_usd": 72.5,
+          "lowest_usd_per_mg": 1.83,
+          "median_usd_per_mg": 2.42
+        }
+      ]
+    },
+    {
+      "compound": "NAD+",
+      "stores_tracked": 97,
+      "read_date": "2026-11-20",
+      "source": {
+        "label": "Peptigrity NAD+ price tracker",
+        "href": "https://peptigrity.com/prices/nad"
+      },
+      "guide": "https://ouralus.com/research/buying/nad-plus/",
+      "sizes": [
+        {
+          "vial_mg": 100,
+          "offers_counted": 4,
+          "lowest_offer_usd": 30,
+          "median_offer_usd": 42.68,
+          "lowest_usd_per_mg": 0.3,
+          "median_usd_per_mg": 0.43
+        },
+        {
+          "vial_mg": 500,
+          "offers_counted": 89,
+          "lowest_offer_usd": 25,
+          "median_offer_usd": 59.75,
+          "lowest_usd_per_mg": 0.05,
+          "median_usd_per_mg": 0.12
+        },
+        {
+          "vial_mg": 1000,
+          "offers_counted": 43,
+          "lowest_offer_usd": 35,
+          "median_offer_usd": 99.48,
+          "lowest_usd_per_mg": 0.04,
+          "median_usd_per_mg": 0.1
+        }
+      ]
+    },
+    {
+      "compound": "Ipamorelin",
+      "stores_tracked": 86,
+      "read_date": "2026-11-18",
+      "source": {
+        "label": "Peptigrity ipamorelin price tracker",
+        "href": "https://peptigrity.com/prices/ipamorelin"
+      },
+      "guide": "https://ouralus.com/research/buying/ipamorelin/",
+      "sizes": [
+        {
+          "vial_mg": 5,
+          "offers_counted": 41,
+          "lowest_offer_usd": 19.97,
+          "median_offer_usd": 35,
+          "lowest_usd_per_mg": 3.99,
+          "median_usd_per_mg": 7
+        },
+        {
+          "vial_mg": 10,
+          "offers_counted": 72,
+          "lowest_offer_usd": 21,
+          "median_offer_usd": 49.99,
+          "lowest_usd_per_mg": 2.1,
+          "median_usd_per_mg": 5
+        }
+      ]
+    }
+  ]
+}

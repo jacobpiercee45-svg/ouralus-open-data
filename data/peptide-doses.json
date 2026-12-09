@@ -1,0 +1,634 @@
+{
+  "name": "Published dose records for research peptides",
+  "description": "Every amount a published study gave, across the research peptides Ouralus sells. Each record was read from the cited study's own PubMed abstract and keeps that study's units. Nothing is recalled, converted between units, or scaled between species.",
+  "source": "https://ouralus.com/research/guides/peptide-dose-database/",
+  "license": "https://ouralus.com/terms/",
+  "attribution": "Ouralus, Published dose records for research peptides",
+  "updated": "2026-12-08",
+  "counts": {
+    "records": 61,
+    "human": 41,
+    "compounds": 15
+  },
+  "fields": {
+    "compound": "The compound as the study names it. A record can name a parent molecule rather than the store name, for example thymosin beta-4 for TB-500.",
+    "species": "Human, Rat or Mouse, as the study reports it.",
+    "route": "How it was given, described as the study describes it.",
+    "amount": "Exactly what the study gave, in the study's own units. Where the abstract states no amount, this is a sentence saying so.",
+    "context": "What the study was doing, in one line.",
+    "year": "Publication year.",
+    "pmid": "PubMed ID. Empty where the record states an absence rather than an amount."
+  },
+  "records": [
+    {
+      "compound": "BPC-157",
+      "slug": "bpc-157",
+      "species": "Rat",
+      "route": "Into the abdomen",
+      "amount": "10 µg/kg a day",
+      "context": "Tendon and muscle healing models",
+      "year": "2003",
+      "pmid": "14554208"
+    },
+    {
+      "compound": "BPC-157",
+      "slug": "bpc-157",
+      "species": "Rat",
+      "route": "Into the abdomen",
+      "amount": "10 ng/kg a day",
+      "context": "The same models, a thousand times lower",
+      "year": "2021",
+      "pmid": "34829776"
+    },
+    {
+      "compound": "BPC-157",
+      "slug": "bpc-157",
+      "species": "Human",
+      "route": "Into the bladder",
+      "amount": "10 mg, once",
+      "context": "Interstitial cystitis pilot study",
+      "year": "2024",
+      "pmid": "39325560"
+    },
+    {
+      "compound": "BPC-157",
+      "slug": "bpc-157",
+      "species": "Human",
+      "route": "By vein",
+      "amount": "10 mg, then 20 mg",
+      "context": "Safety pilot study",
+      "year": "2025",
+      "pmid": "40131143"
+    },
+    {
+      "compound": "BPC-157",
+      "slug": "bpc-157",
+      "species": "Human",
+      "route": "Into the knee",
+      "amount": "Amount not stated",
+      "context": "Case series in knee pain",
+      "year": "2021",
+      "pmid": "34324435"
+    },
+    {
+      "compound": "TB-500",
+      "slug": "tb-500",
+      "species": "Rat",
+      "route": "Into the abdomen",
+      "amount": "60 µg/kg a day for 4 weeks",
+      "context": "Achilles tendon, the one study of TB-500 by name",
+      "year": "2026",
+      "pmid": "42542926"
+    },
+    {
+      "compound": "Thymosin beta-4",
+      "slug": "tb-500",
+      "species": "Rat",
+      "route": "Into the abdomen",
+      "amount": "2, 12 or 18 mg/kg",
+      "context": "Stroke dose-response; 18 mg/kg did not work",
+      "year": "2014",
+      "pmid": "25060418"
+    },
+    {
+      "compound": "Thymosin beta-4",
+      "slug": "tb-500",
+      "species": "Rat",
+      "route": "Into the abdomen",
+      "amount": "6 mg/kg",
+      "context": "Traumatic brain injury",
+      "year": "2011",
+      "pmid": "20486893"
+    },
+    {
+      "compound": "Thymosin beta-4",
+      "slug": "tb-500",
+      "species": "Mouse",
+      "route": "Into the abdomen",
+      "amount": "6 mg/kg",
+      "context": "Bone fracture healing",
+      "year": "2014",
+      "pmid": "25042765"
+    },
+    {
+      "compound": "Thymosin beta-4",
+      "slug": "tb-500",
+      "species": "Mouse",
+      "route": "Injection",
+      "amount": "150 µg per mouse, twice a week for 6 months",
+      "context": "Muscular dystrophy model",
+      "year": "2010",
+      "pmid": "20126456"
+    },
+    {
+      "compound": "Thymosin beta-4",
+      "slug": "tb-500",
+      "species": "Human",
+      "route": "By vein",
+      "amount": "42, 140, 420 or 1,260 mg",
+      "context": "Safety study in 40 healthy volunteers",
+      "year": "2010",
+      "pmid": "20536472"
+    },
+    {
+      "compound": "Thymosin beta-4",
+      "slug": "tb-500",
+      "species": "Human",
+      "route": "On the wound",
+      "amount": "Gel, rising strengths; 0.03% singled out",
+      "context": "Venous leg ulcers, 73 people",
+      "year": "2010",
+      "pmid": "20536470"
+    },
+    {
+      "compound": "Thymosin beta-4",
+      "slug": "tb-500",
+      "species": "Human",
+      "route": "Eye drops",
+      "amount": "0.1%, up to 6 times a day",
+      "context": "Dry eye and non-healing cornea",
+      "year": "2015",
+      "pmid": "25826322"
+    },
+    {
+      "compound": "Ipamorelin",
+      "slug": "ipamorelin",
+      "species": "Human",
+      "route": "By vein, 15-minute infusion",
+      "amount": "3, 10, 30, 60 or 100 µg/kg",
+      "context": "Pharmacokinetics, 8 men per dose",
+      "year": "1999",
+      "pmid": "10496658"
+    },
+    {
+      "compound": "Ipamorelin",
+      "slug": "ipamorelin",
+      "species": "Human",
+      "route": "By vein, twice a day",
+      "amount": "0.03 mg/kg",
+      "context": "Phase 2 after bowel surgery; missed its endpoint",
+      "year": "2014",
+      "pmid": "25331030"
+    },
+    {
+      "compound": "Ipamorelin",
+      "slug": "ipamorelin",
+      "species": "Rat",
+      "route": "Injection",
+      "amount": "18, 90 or 450 µg a day",
+      "context": "Bone growth rate",
+      "year": "1999",
+      "pmid": "10022527"
+    },
+    {
+      "compound": "Ipamorelin",
+      "slug": "ipamorelin",
+      "species": "Rat",
+      "route": "Injection, three times a day",
+      "amount": "100 µg/kg",
+      "context": "Growth and body composition",
+      "year": "2001",
+      "pmid": "11248669"
+    },
+    {
+      "compound": "MOTS-c",
+      "slug": "mots-c",
+      "species": "Rat",
+      "route": "Into the abdomen",
+      "amount": "0.5 mg/kg a day for 8 weeks",
+      "context": "Diabetic heart models",
+      "year": "2023",
+      "pmid": "37957221"
+    },
+    {
+      "compound": "MOTS-c",
+      "slug": "mots-c",
+      "species": "Mouse",
+      "route": "Injection",
+      "amount": "15 mg/kg a day",
+      "context": "Limb immobilization",
+      "year": "2024",
+      "pmid": "38170165"
+    },
+    {
+      "compound": "MOTS-c",
+      "slug": "mots-c",
+      "species": "Mouse",
+      "route": "Injection",
+      "amount": "15 mg/kg, one dose",
+      "context": "Acute exercise test; ran 12% longer",
+      "year": "2022",
+      "pmid": "35808870"
+    },
+    {
+      "compound": "MOTS-c",
+      "slug": "mots-c",
+      "species": "Mouse",
+      "route": "Injection",
+      "amount": "20 mg/kg, 4 hours before the model",
+      "context": "Sepsis brain injury",
+      "year": "2026",
+      "pmid": "40753494"
+    },
+    {
+      "compound": "MOTS-c",
+      "slug": "mots-c",
+      "species": "Human",
+      "route": "None",
+      "amount": "Never given to a person",
+      "context": "All 157 human records measure circulating levels",
+      "year": "2026",
+      "pmid": ""
+    },
+    {
+      "compound": "GHK-Cu",
+      "slug": "ghk-cu",
+      "species": "Mouse",
+      "route": "Into the abdomen, alternate days",
+      "amount": "0.2, 2 or 20 µg per gram a day",
+      "context": "Lung fibrosis model",
+      "year": "2020",
+      "pmid": "31809714"
+    },
+    {
+      "compound": "GHK-Cu",
+      "slug": "ghk-cu",
+      "species": "Rat",
+      "route": "At the graft",
+      "amount": "0.3 or 3 mg/mL",
+      "context": "Ligament reconstruction, 72 rats; improvement was transient",
+      "year": "2015",
+      "pmid": "25731775"
+    },
+    {
+      "compound": "GHK-Cu",
+      "slug": "ghk-cu",
+      "species": "Rat",
+      "route": "Gel on the wound",
+      "amount": "Twice a day for 10 days",
+      "context": "Irradiated skin flap",
+      "year": "2013",
+      "pmid": "23744835"
+    },
+    {
+      "compound": "GHK-Cu",
+      "slug": "ghk-cu",
+      "species": "Human",
+      "route": "On the skin",
+      "amount": "Strength not stated",
+      "context": "The one randomized trial, 13 patients, no difference on blinded review",
+      "year": "2006",
+      "pmid": "16847171"
+    },
+    {
+      "compound": "NAD+",
+      "slug": "nad-",
+      "species": "Human",
+      "route": "By vein",
+      "amount": "10 mg a day for 7 days",
+      "context": "180 adults, ischemic cardiomyopathy; ejection fraction 45.4% vs 42.4%",
+      "year": "2026",
+      "pmid": "40954388"
+    },
+    {
+      "compound": "NAD+",
+      "slug": "nad-",
+      "species": "Human",
+      "route": "By vein",
+      "amount": "3 µmol a minute for 6 hours",
+      "context": "Plasma NAD+ unchanged for the first 2 hours",
+      "year": "2019",
+      "pmid": "31572171"
+    },
+    {
+      "compound": "NAD+",
+      "slug": "nad-",
+      "species": "Human",
+      "route": "By vein",
+      "amount": "250 mg in 500 mL, every 2 weeks",
+      "context": "Single case report",
+      "year": "2026",
+      "pmid": "42751848"
+    },
+    {
+      "compound": "Nicotinamide riboside",
+      "slug": "nad-",
+      "species": "Human",
+      "route": "By mouth, twice a day",
+      "amount": "Up to 1,000 mg with 200 mg pterostilbene",
+      "context": "Acute kidney injury, escalating safety study",
+      "year": "2020",
+      "pmid": "32791973"
+    },
+    {
+      "compound": "Nicotinamide mononucleotide",
+      "slug": "nad-",
+      "species": "Human",
+      "route": "By mouth",
+      "amount": "250 mg a day for 12 weeks",
+      "context": "Older adults",
+      "year": "2022",
+      "pmid": "35215405"
+    },
+    {
+      "compound": "Nicotinamide mononucleotide",
+      "slug": "nad-",
+      "species": "Human",
+      "route": "By mouth",
+      "amount": "300, 600 or 1,200 mg a day",
+      "context": "Amateur runners",
+      "year": "2021",
+      "pmid": "34238308"
+    },
+    {
+      "compound": "SS-31",
+      "slug": "ss-31",
+      "species": "Human",
+      "route": "Under the skin",
+      "amount": "40 mg a day for 24 weeks",
+      "context": "Phase 3 in mitochondrial myopathy, 218 people; missed both endpoints",
+      "year": "2023",
+      "pmid": "37268435"
+    },
+    {
+      "compound": "SS-31",
+      "slug": "ss-31",
+      "species": "Human",
+      "route": "Under the skin",
+      "amount": "40 mg a day, out to 168 weeks",
+      "context": "Barth syndrome extension",
+      "year": "2024",
+      "pmid": "38602181"
+    },
+    {
+      "compound": "SS-31",
+      "slug": "ss-31",
+      "species": "Human",
+      "route": "Under the skin",
+      "amount": "4 mg or 40 mg a day for 28 days",
+      "context": "Heart failure phase 2",
+      "year": "2020",
+      "pmid": "32068002"
+    },
+    {
+      "compound": "SS-31",
+      "slug": "ss-31",
+      "species": "Human",
+      "route": "By vein",
+      "amount": "Up to 0.25 mg per kg an hour, 2 hours",
+      "context": "Dose escalation in mitochondrial myopathy",
+      "year": "2018",
+      "pmid": "29500292"
+    },
+    {
+      "compound": "SS-31",
+      "slug": "ss-31",
+      "species": "Human",
+      "route": "By vein",
+      "amount": "0.05 mg per kg an hour for 1 hour",
+      "context": "Heart attack reperfusion, 118 people; missed its endpoint",
+      "year": "2016",
+      "pmid": "26586786"
+    },
+    {
+      "compound": "SS-31",
+      "slug": "ss-31",
+      "species": "Human",
+      "route": "Eye drops",
+      "amount": "1% solution, 52 weeks",
+      "context": "Leber hereditary optic neuropathy, 12 people",
+      "year": "2024",
+      "pmid": "37923251"
+    },
+    {
+      "compound": "Epithalamin",
+      "slug": "epitalon",
+      "species": "Human",
+      "route": "Into muscle",
+      "amount": "100 mg",
+      "context": "Inside a cervical cancer protocol; the gland extract, not the tetrapeptide",
+      "year": "1999",
+      "pmid": "10532103"
+    },
+    {
+      "compound": "Epithalamin",
+      "slug": "epitalon",
+      "species": "Human",
+      "route": "Courses over years",
+      "amount": "6 courses over 3 years",
+      "context": "39 coronary patients against 40 controls",
+      "year": "2011",
+      "pmid": "22451889"
+    },
+    {
+      "compound": "Epitalon",
+      "slug": "epitalon",
+      "species": "Human",
+      "route": "Not reported",
+      "amount": "No published amount",
+      "context": "No abstract of the tetrapeptide in people states one",
+      "year": "2026",
+      "pmid": ""
+    },
+    {
+      "compound": "Semax",
+      "slug": "semax",
+      "species": "Human",
+      "route": "In the nose",
+      "amount": "12 mg a day moderate, 18 mg a day severe",
+      "context": "Acute hemispheric stroke, courses of 5 to 10 days",
+      "year": "1997",
+      "pmid": "11517472"
+    },
+    {
+      "compound": "Semax",
+      "slug": "semax",
+      "species": "Human",
+      "route": "In the nose",
+      "amount": "6,000 µg a day for 10 days, two courses",
+      "context": "Ischemic stroke by stage",
+      "year": "2018",
+      "pmid": "29798983"
+    },
+    {
+      "compound": "Semax",
+      "slug": "semax",
+      "species": "Human",
+      "route": "In the nose",
+      "amount": "1% solution",
+      "context": "Motor neuron disease, 27 patients, open label",
+      "year": "2007",
+      "pmid": "18379501"
+    },
+    {
+      "compound": "KPV",
+      "slug": "kpv",
+      "species": "Mouse",
+      "route": "Into the abdomen",
+      "amount": "1 mg/kg, once",
+      "context": "Brain injury, 30 minutes after the insult",
+      "year": "2013",
+      "pmid": "23940690"
+    },
+    {
+      "compound": "KPV",
+      "slug": "kpv",
+      "species": "Human",
+      "route": "None",
+      "amount": "Never given to a person",
+      "context": "No KPV record on PubMed is tagged as a clinical trial",
+      "year": "2026",
+      "pmid": ""
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, slow infusion",
+      "amount": "25 nmol/kg (21.2 µg/kg)",
+      "context": "First study in people, 6 volunteers",
+      "year": "1981",
+      "pmid": "6895513"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein",
+      "amount": "25 nmol/kg (21.2 µg/kg)",
+      "context": "6 middle-aged chronic insomniacs",
+      "year": "1981",
+      "pmid": "7028502"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, single and repeated",
+      "amount": "25 nmol/kg (21.2 µg/kg)",
+      "context": "Five pooled studies, Basel group",
+      "year": "1983",
+      "pmid": "6689058"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "Injection, a series of ten",
+      "amount": "Amount not stated in the abstract",
+      "context": "Open series, 7 patients, 3 to 7 months of follow-up",
+      "year": "1984",
+      "pmid": "6391926"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, before sleep",
+      "amount": "25 nmol/kg (21.2 µg/kg)",
+      "context": "Review of the group's own injection studies",
+      "year": "1984",
+      "pmid": "6391925"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, 7 consecutive nights",
+      "amount": "25 nmol/kg (21.2 µg/kg)",
+      "context": "14 patients, sleep plus daytime performance",
+      "year": "1987",
+      "pmid": "3622582"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, four nights, crossover",
+      "amount": "25 nmol/kg (21.2 µg/kg)",
+      "context": "Independent replication; little clinical significance",
+      "year": "1987",
+      "pmid": "3583493"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, single",
+      "amount": "25 nmol/kg (21.2 µg/kg)",
+      "context": "11 healthy men, plasma ACTH fell for 3 hours",
+      "year": "1989",
+      "pmid": "2554357"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, afternoon, three days",
+      "amount": "25 nmol/kg (21.2 µg/kg)",
+      "context": "16 patients; effects judged weak",
+      "year": "1992",
+      "pmid": "1299794"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, over 30 minutes",
+      "amount": "25 µg/kg (29.5 nmol/kg)",
+      "context": "8 healthy women; growth hormone and prolactin unmoved",
+      "year": "1993",
+      "pmid": "8475226"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, over 10 minutes",
+      "amount": "25 nmol/kg (21.2 µg/kg)",
+      "context": "15 healthy men; ACTH fell, vasopressin did not move",
+      "year": "1994",
+      "pmid": "7698722"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, over 2 hours",
+      "amount": "3 mg and 4 mg in total",
+      "context": "20 healthy men; no effect on ACTH or cortisol",
+      "year": "1995",
+      "pmid": "7777652"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "Not stated in the record",
+      "amount": "No abstract published; no amount stated",
+      "context": "Open trial in opioid detoxification",
+      "year": "1998",
+      "pmid": "9617990"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "By vein, bolus",
+      "amount": "25, 50 or 100 nmol/kg (21.2, 42.4 or 84.9 µg/kg)",
+      "context": "The only dose-ranging study; lightened anaesthesia",
+      "year": "2009",
+      "pmid": "19142086"
+    },
+    {
+      "compound": "DSIP",
+      "slug": "dsip",
+      "species": "Human",
+      "route": "Into the nose",
+      "amount": "0.3 mg a day for two months",
+      "context": "Diabetic retinopathy, 30 patients, as deltalicin",
+      "year": "2014",
+      "pmid": "25739189"
+    }
+  ]
+}

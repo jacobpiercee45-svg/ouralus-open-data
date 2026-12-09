@@ -1,0 +1,302 @@
+{
+  "name": "FDA category 2 bulk drug substances, and the nominations withdrawn from the list",
+  "description": "Every substance on FDA's category 2 list for compounding under sections 503A and 503B of the FD&C Act, plus the nominations withdrawn from it, read off FDA's own page. Rows that Ouralus sells are marked.",
+  "scope": "These lists are about what a compounding pharmacy may compound under FD&C Act sections 503A and 503B. They are not a controlled-substances schedule, they say nothing about possession, and they say nothing about material sold for laboratory research. A substance that is not in category 2 is not thereby allowed, safe or legal.",
+  "source": "https://ouralus.com/research/guides/fda-compounding-list-peptides/",
+  "license": "https://ouralus.com/terms/",
+  "attribution": "Ouralus, FDA category 2 bulk drug substances and withdrawn nominations",
+  "fda": {
+    "url": "https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks",
+    "title": "Certain Bulk Drug Substances for Use in Compounding that May Present Significant Safety Risks",
+    "content_current_as_of": "22 April 2026",
+    "read": "8 December 2026",
+    "quoted": {
+      "category2": "Bulk drug substances that may present significant safety risks have been placed in category 2 under the interim policies.",
+      "withdrawn": "This list of bulk drug substances previously in category 2 of the interim policies were withdrawn by the nominators."
+    }
+  },
+  "updated": "2026-12-08",
+  "counts": {
+    "total": 30,
+    "category2": 14,
+    "withdrawn": 16,
+    "sold_by_ouralus": 11
+  },
+  "fields": {
+    "substance": "As FDA's page names it.",
+    "status": "category2, or withdrawn where the nomination was withdrawn.",
+    "compounding_list": "503A, 503B, or both. Category 2 rows only.",
+    "date_added": "The date FDA's page gives for addition to category 2. Category 2 rows only.",
+    "concern_abridged": "Our abridgement of the concern FDA records, written by us. NOT an FDA quotation.",
+    "sold_by_ouralus": "Our catalogue pages for that substance, where we sell it. Empty where we do not."
+  },
+  "substances": [
+    {
+      "substance": "Cesium chloride",
+      "status": "category2",
+      "compounding_list": "503A",
+      "date_added": "30 July 2018",
+      "concern_abridged": "Heart toxicity, irregular heartbeats and death.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Chloral hydrate",
+      "status": "category2",
+      "compounding_list": "503B",
+      "date_added": "5 October 2022",
+      "concern_abridged": "Dosing errors, oversedation and death, particularly in children.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Diethylstilbestrol",
+      "status": "category2",
+      "compounding_list": "503B",
+      "date_added": "21 August 2023",
+      "concern_abridged": "Several cancers following exposure before birth.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Domperidone",
+      "status": "category2",
+      "compounding_list": "503A",
+      "date_added": "27 October 2015",
+      "concern_abridged": "Life-threatening arrhythmias and sudden cardiac death.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Edetate disodium (except ophthalmic use)",
+      "status": "category2",
+      "compounding_list": "503B",
+      "date_added": "12 October 2022",
+      "concern_abridged": "Confusion with edetate calcium disodium, with deaths reported.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Germanium sesquioxide",
+      "status": "category2",
+      "compounding_list": "503A",
+      "date_added": "9 June 2016",
+      "concern_abridged": "Likely contamination with toxic forms of germanium; kidney injury and death.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Growth hormone releasing peptide-2 (GHRP-2), injectable and nasal",
+      "status": "category2",
+      "compounding_list": "503B",
+      "date_added": "29 September 2023",
+      "concern_abridged": "Immunogenicity concerns, and reports of serious adverse events where causality is not established.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Growth hormone releasing peptide-6 (GHRP-6)",
+      "status": "category2",
+      "compounding_list": "503B",
+      "date_added": "29 September 2023",
+      "concern_abridged": "Immunogenicity concerns, and possible effects on cortisol and blood glucose.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Ibutamoren mesylate",
+      "status": "category2",
+      "compounding_list": "503A and 503B",
+      "date_added": "2023 (503A), 2022 (503B)",
+      "concern_abridged": "Potential for congestive heart failure, from a trial stopped early.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Ipamorelin acetate",
+      "status": "category2",
+      "compounding_list": "503B",
+      "date_added": "29 September 2023",
+      "concern_abridged": "Immunogenicity concerns, and a study reporting deaths with intravenous use. Other injectable routes lack safety data.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/ipamorelin/",
+        "https://ouralus.com/catalogue/ipamorelin-10mg/"
+      ]
+    },
+    {
+      "substance": "Kisspeptin-10",
+      "status": "category2",
+      "compounding_list": "503A",
+      "date_added": "29 September 2023",
+      "concern_abridged": "Immunogenicity concerns, and little safety data for the proposed routes.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Neomycin sulfate (parenteral, with exceptions)",
+      "status": "category2",
+      "compounding_list": "503B",
+      "date_added": "12 October 2022",
+      "concern_abridged": "Kidney damage, irreversible hearing and balance loss, paralysis or respiratory failure.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Quinacrine hydrochloride (intrauterine use)",
+      "status": "category2",
+      "compounding_list": "503A and 503B",
+      "date_added": "2016 (503A), 2021 (503B)",
+      "concern_abridged": "A known mutagen, linked to serious reactions and reproductive tract cancers.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Tranilast",
+      "status": "category2",
+      "compounding_list": "503B",
+      "date_added": "29 September 2023",
+      "concern_abridged": "Potential serious liver, blood and kidney adverse events.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "AOD-9604",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns and limited safety data; serious adverse events reported, causality unclear.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "BPC-157",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns, and little safety information for the proposed routes.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/bpc-157/"
+      ]
+    },
+    {
+      "substance": "Cathelicidin LL-37",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns; nonclinical findings on male reproduction and possible tumour promotion.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "CJC-1295",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns; serious adverse events including increased heart rate and vasodilation; limited clinical data.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/cjc-ipa/"
+      ]
+    },
+    {
+      "substance": "Dihexa acetate",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "No human exposure data, so safety issues are unknown.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Emideltide (DSIP)",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns, and no safety data for the proposed route.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/dsip/"
+      ]
+    },
+    {
+      "substance": "Epitalon",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns from aggregation and impurities; no safety data for the proposed route.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/epitalon/"
+      ]
+    },
+    {
+      "substance": "GHK-Cu (injectable routes)",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns, and limited human data.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/ghk/",
+        "https://ouralus.com/catalogue/ghk-50mg/"
+      ]
+    },
+    {
+      "substance": "KPV",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "No human exposure data, so safety issues are unknown.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/kpv/"
+      ]
+    },
+    {
+      "substance": "Mechano growth factor pegylated (PEG-MGF)",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns, and no human exposure data.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Melanotan II",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns; case reports of melanoma, a brain-vessel disorder and priapism.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/mt2/"
+      ]
+    },
+    {
+      "substance": "MOTs-C",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns, and no human exposure data.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/mots-c/",
+        "https://ouralus.com/catalogue/mots-c-20mg/",
+        "https://ouralus.com/catalogue/mots-c-40mg/"
+      ]
+    },
+    {
+      "substance": "Selank acetate (TP-7)",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns, and safety information lacking.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Semax (heptapeptide)",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns, and limited safety information for the proposed routes.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/semax/",
+        "https://ouralus.com/catalogue/na-semax/"
+      ]
+    },
+    {
+      "substance": "Thymosin-alpha 1 (Ta1)",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns, and inadequate safety information.",
+      "sold_by_ouralus": []
+    },
+    {
+      "substance": "Thymosin beta-4, fragment (LKKTETQ), also known as TB-500",
+      "status": "withdrawn",
+      "compounding_list": null,
+      "date_added": null,
+      "concern_abridged": "Immunogenicity concerns, and no human exposure data.",
+      "sold_by_ouralus": [
+        "https://ouralus.com/catalogue/tb-500/"
+      ]
+    }
+  ]
+}

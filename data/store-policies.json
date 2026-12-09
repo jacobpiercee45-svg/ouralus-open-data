@@ -1,0 +1,346 @@
+{
+  "name": "What US research peptide stores state about shipping, lost parcels, refunds and payment",
+  "description": "One record per store, each cell read from that store's own public pages on the date given. Nothing is inferred and nothing is scored: there is no ranking, no rating and no adjective about any store. An empty string means those pages did not state it, which is a finding rather than a gap.",
+  "source": "https://ouralus.com/research/guides/peptide-store-policies-compared/",
+  "license": "https://ouralus.com/terms/",
+  "attribution": "Ouralus, What US research peptide stores state about shipping, lost parcels, refunds and payment",
+  "disclosure": "Ouralus sells research peptides. The record with is_ouralus true is our own published terms, included so the comparison is readable rather than hidden.",
+  "updated": "2026-12-07",
+  "counts": {
+    "stores": 11
+  },
+  "fields": {
+    "store": "The store, as its own site writes it.",
+    "payment": "The payment methods its pages list. Empty where none are listed; the methods still appear at its checkout.",
+    "cutoff": "The time of day it says an order still ships the same business day.",
+    "lost": "What it says happens to a parcel lost in transit.",
+    "damaged": "What it says happens to a parcel that arrives damaged.",
+    "refund": "Its refund and change-of-mind returns position.",
+    "freeShip": "The order size at which it says shipping stops costing extra.",
+    "shipsTo": "Where it says it ships, or where it says it ships from.",
+    "support": "How its pages say to reach it.",
+    "is_ouralus": "True on the one record that is us.",
+    "sources": "The pages each value was read from, with the date each was read."
+  },
+  "stores": [
+    {
+      "store": "Ouralus",
+      "is_ouralus": true,
+      "page": "https://ouralus.com/catalogue/",
+      "payment": "Card or USDC (crypto)",
+      "cutoff": "4 PM ET, business days",
+      "lost": "Reshipped at no cost",
+      "damaged": "Reshipped at no cost, photo within 7 days",
+      "refund": "All sales final; problems are reshipped",
+      "freeShip": "Free over $50, otherwise $10.60 flat",
+      "shipsTo": "US addresses",
+      "support": "Email (support@ouralus.com) and site chat",
+      "sources": []
+    },
+    {
+      "store": "American Peptides",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/guides/is-american-peptides-legit/",
+      "payment": "",
+      "cutoff": "",
+      "lost": "",
+      "damaged": "",
+      "refund": "",
+      "freeShip": "Orders over $300",
+      "shipsTo": "A facility in Louisiana, tracked, with a tracking number on every order",
+      "support": "Typically within one business day",
+      "sources": [
+        {
+          "label": "American Peptides home",
+          "url": "https://www.americanpeptides.us/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Support",
+          "url": "https://www.americanpeptides.us/support",
+          "read": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "store": "Amino Club",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/alternatives/amino-club/",
+      "payment": "Visa, American Express, Apple Pay, Google Pay",
+      "cutoff": "3 PM Eastern, business days",
+      "lost": "Risk passes to the buyer at the carrier; the pages we read describe no reship",
+      "damaged": "One replacement per invoice, photos within 14 days",
+      "refund": "None for change of mind; Research Panel invoices non-refundable",
+      "freeShip": "Standard shipping free over $100",
+      "shipsTo": "US only, including PO Box and APO/FPO",
+      "support": "Email, replies within 24 business hours",
+      "sources": [
+        {
+          "label": "Amino Club FAQ",
+          "url": "https://www.aminoclub.com/us/faq",
+          "read": "2026-12-06"
+        },
+        {
+          "label": "Amino Club shipping information",
+          "url": "https://www.aminoclub.com/us/shipping",
+          "read": "2026-12-06"
+        },
+        {
+          "label": "Amino Club returns and refunds",
+          "url": "https://www.aminoclub.com/us/returns",
+          "read": "2026-12-06"
+        },
+        {
+          "label": "Amino Club llms.txt",
+          "url": "https://www.aminoclub.com/llms.txt",
+          "read": "2026-12-06"
+        },
+        {
+          "label": "Amino Club terms of service",
+          "url": "https://www.aminoclub.com/us/terms",
+          "read": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "store": "Biotech Peptides",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/guides/is-biotech-peptides-legit/",
+      "payment": "",
+      "cutoff": "1 PM Pacific on business days",
+      "lost": "Reshipped free as the same order",
+      "damaged": "Replaced free",
+      "refund": "Not accepted, stated as being because of the nature of the products; 30 days",
+      "freeShip": "",
+      "shipsTo": "",
+      "support": "",
+      "sources": [
+        {
+          "label": "Biotech Peptides home",
+          "url": "https://biotechpeptides.com/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "About",
+          "url": "https://biotechpeptides.com/about-us/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Shipping and refunds",
+          "url": "https://biotechpeptides.com/shipping-refunds/",
+          "read": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "store": "Core Peptides",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/alternatives/core-peptides/",
+      "payment": "Not listed on the pages we read",
+      "cutoff": "4 PM Eastern, weekdays",
+      "lost": "Terms say not responsible",
+      "damaged": "Not described on the pages we read",
+      "refund": "Cancel before shipping; requests up to 30 days after ordering",
+      "freeShip": "USPS Priority free at $200+",
+      "shipsTo": "USA",
+      "support": "Email and phone, weekdays 9 to 5 Eastern",
+      "sources": [
+        {
+          "label": "Core Peptides shipping, returns and refunds (last updated 09/30/2026)",
+          "url": "https://www.corepeptides.com/shipping/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Core Peptides terms and conditions",
+          "url": "https://www.corepeptides.com/terms/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Core Peptides contact page",
+          "url": "https://www.corepeptides.com/contact-us/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Core Peptides homepage",
+          "url": "https://www.corepeptides.com/",
+          "read": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "store": "Prism Labs",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/guides/is-prism-labs-legit/",
+      "payment": "Stripe checkout: major cards, Apple Pay, Google Pay, and Amazon Pay or Link where offered",
+      "cutoff": "4:30 PM Central on weekdays, 3:30 PM Saturday, 2 PM Sunday, with fulfilment seven days a week",
+      "lost": "",
+      "damaged": "Covered by a shipment protection included at no extra cost, reported with photographs within 48 hours",
+      "refund": "All sales final",
+      "freeShip": "UPS Ground at 1 to 5 business days or UPS 2nd Day Air; USPS for PO boxes, military addresses, Alaska, Hawaii and territories",
+      "shipsTo": "Texas, with shipping within the United States only and international orders on hold over customs",
+      "support": "",
+      "sources": [
+        {
+          "label": "Prism Labs home",
+          "url": "https://prismlabs.store/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "FAQ",
+          "url": "https://prismlabs.store/pages/faq",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Shipping policy",
+          "url": "https://prismlabs.store/policies/shipping-policy",
+          "read": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "store": "PS Peptides",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/alternatives/ps-peptides/",
+      "payment": "Not listed on the pages we read",
+      "cutoff": "2 PM Eastern, business days",
+      "lost": "Not described in its terms",
+      "damaged": "Photo and video within 3 days of delivery",
+      "refund": "No returns; refund if an outside lab test fails its stated thresholds",
+      "freeShip": "Free on any order; UPS 2nd Day Air over $200",
+      "shipsTo": "US, plus Canada, EU, UK and Australia",
+      "support": "Email, 9 AM to 10 PM Eastern daily",
+      "sources": [
+        {
+          "label": "PSPeptides homepage and FAQ",
+          "url": "https://pspeptides.com/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "PSPeptides terms and policies (last updated May 17, 2026)",
+          "url": "https://pspeptides.com/terms/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "PSPeptides contact page",
+          "url": "https://pspeptides.com/contact/",
+          "read": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "store": "Pure Health Peptides",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/guides/is-pure-health-peptides-legit/",
+      "payment": "",
+      "cutoff": "11 AM Pacific, usually shipping the same business day",
+      "lost": "Replaced or refunded only when $2.99 shipping insurance was added; damage photographed within 48 hours",
+      "damaged": "Replaced or refunded only when $2.99 shipping insurance was added; damage photographed within 48 hours",
+      "refund": "The pages we read state no general returns policy",
+      "freeShip": "$10.99 flat within the US, free over $175 of product value",
+      "shipsTo": "A facility in California, USPS Priority Mail, 2 to 3 business days, US only",
+      "support": "",
+      "sources": [
+        {
+          "label": "Pure Health Peptides home",
+          "url": "https://www.purehealthpeptides.co/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "FAQs",
+          "url": "https://www.purehealthpeptides.co/faqs",
+          "read": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "store": "Simms Research",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/guides/is-simms-research-legit/",
+      "payment": "Visa, Mastercard, Amex, Discover, Apple Pay, Google Pay, Klarna, Venmo; no crypto",
+      "cutoff": "5 PM Eastern for same-day shipping",
+      "lost": "Replaced free, including a parcel missing after a Delivered scan; refund if no replacement",
+      "damaged": "Replaced free with photos within 48 hours; refund if no replacement",
+      "refund": "Sales final for change of mind; delivery problems replaced or refunded",
+      "freeShip": "FedEx 2-Day free over $200",
+      "shipsTo": "Fulfilled from the US; destinations not listed",
+      "support": "Email",
+      "sources": [
+        {
+          "label": "Simms Research FAQ",
+          "url": "https://simmsresearch.com/faq/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Simms Research payment options",
+          "url": "https://simmsresearch.com/peptide-payment-options/",
+          "read": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "store": "Swiss Chems",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/alternatives/swiss-chems/",
+      "payment": "Cards, ACH, Zelle, Interac, crypto",
+      "cutoff": "12 PM Eastern, business days",
+      "lost": "No reship after a Delivered scan; transit loss not described",
+      "damaged": "Free reship with a photo within 7 business days",
+      "refund": "7-day returns on some items, 15% restocking fee",
+      "freeShip": "US orders over $100 (USPS, 5 to 7 days)",
+      "shipsTo": "US and international",
+      "support": "Email, phone and live chat, 24/7",
+      "sources": [
+        {
+          "label": "SwissChems shipping policy",
+          "url": "https://swisschems.is/shipping/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "SwissChems FAQs",
+          "url": "https://swisschems.is/faqs/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "SwissChems homepage",
+          "url": "https://swisschems.is/",
+          "read": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "store": "Verified Peptides",
+      "is_ouralus": false,
+      "page": "https://ouralus.com/research/alternatives/verified-peptides/",
+      "payment": "Credit cards and standard checkout",
+      "cutoff": "2 PM Eastern, weekdays",
+      "lost": "Reship considered case by case",
+      "damaged": "Not described on the pages we read",
+      "refund": "7-day returns on its shipping page; terms say all sales final",
+      "freeShip": "FedEx 2 Day free over $200",
+      "shipsTo": "USA only",
+      "support": "Email and contact form",
+      "sources": [
+        {
+          "label": "Verified Peptides shipping and returns policy",
+          "url": "https://verifiedpeptides.com/shipping-2/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Verified Peptides FAQ",
+          "url": "https://verifiedpeptides.com/faq/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Verified Peptides terms of use",
+          "url": "https://verifiedpeptides.com/terms-of-use/",
+          "read": "2026-12-07"
+        },
+        {
+          "label": "Verified Peptides homepage",
+          "url": "https://verifiedpeptides.com/",
+          "read": "2026-12-07"
+        }
+      ]
+    }
+  ]
+}
