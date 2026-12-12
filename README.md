@@ -12,6 +12,8 @@ labelled wherever we appear in one.
 
 Licence: CC BY 4.0. Attribute Ouralus and link the source page.
 
+Permanent, citable copy: Zenodo, DOI [10.5281/zenodo.25030221](https://doi.org/10.5281/zenodo.25030221).
+
 ## 1. Published dose records
 
 `data/peptide-doses.csv` · `data/peptide-doses.json`
