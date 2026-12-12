@@ -1,6 +1,6 @@
 # Ouralus open data
 
-Four datasets about the US research peptide market, published as files so they
+Five datasets about the US research peptide market, published as files so they
 can be cited and checked rather than retyped. Each one is generated from the
 same records the human-readable page renders, so a file and its page cannot
 disagree. Every figure carries the date it was read.
@@ -104,6 +104,14 @@ Columns: `substance`, `status`, `compounding_list`, `date_added`,
 `fda_content_current_as_of`, `read_date`.
 
 Source: <https://ouralus.com/research/guides/fda-compounding-list-peptides/>
+
+## 5. Measured vial content against label
+
+`data/ouralus-label-accuracy.csv`
+
+Janoshik's measured quantity per vial against the label for 21 vials of 21 different products or sizes: 16 over label, 5 under, none exact, median difference 7%. One vial per row, one analysis date per row, and the lab verify key on every row, so each report can be pulled from janoshik.com/verify. **Not a specification or a batch average**: there are no lot numbers on these reports, and the reports were ordered by the manufacturer of the stock Ouralus sells, not by Ouralus. Two bacteriostatic water rows are marked `excluded=yes` because that report gives a concentration, not a quantity per vial.
+
+Source: <https://ouralus.com/research/guides/peptide-vial-content-vs-label/>
 
 ## Corrections
 

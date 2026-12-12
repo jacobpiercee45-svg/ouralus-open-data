@@ -1,0 +1,31 @@
+# Measured vial content against label. Generated 2026-12-12. Source: https://ouralus.com/research/guides/peptide-vial-content-vs-label/
+# Each figure is the quantity the lab measured in the single vial it analysed, on the analysis date shown. It is not a specification, not a guarantee and not a batch average: there are no lot numbers on these reports.
+# 21 vials: 16 over label, 5 under, 0 exact. Median difference 7%.
+# Reports were ordered by the manufacturer of the stock Ouralus sells, not commissioned by Ouralus, and are published uncropped.
+# Every row carries the laboratory verify key. Enter it at janoshik.com/verify to get the lab's own copy of that report.
+# excluded=yes marks a report we publish that this comparison cannot make; the reason is in the note column.
+# Licence CC BY 4.0, attribution "Ouralus, measured vial content against label". Corrections: https://ouralus.com/contact/
+"slug","name","label_mg","measured_mg","delta_mg","delta_pct","direction","note","lab","task","analysis_date","verify_key","excluded","certificate"
+"ghk","GHK","100","90.82","-9.18","-9.2","under","Report breaks this down as GHK content 76.20 mg; copper content 14.62 mg.","Janoshik","215318","2026-07-31","FFU7FYYJNJ9V","no","https://ouralus.com/certificates/ghk/"
+"ghk-50mg","GHK 50 mg","50","48.35","-1.65","-3.3","under","","Janoshik","89872","2025-11-25","EP4QIRBYZC47","no","https://ouralus.com/certificates/ghk-50mg/"
+"na-semax","NA-Semax","30","29.07","-0.93","-3.1","under","","Janoshik","165289","2026-05-28","Q2ZKKQP84UAW","no","https://ouralus.com/certificates/na-semax/"
+"nad-plus","NAD +","500","486.17","-13.83","-2.8","under","","Janoshik","92008","2025-12-05","VC63IEZ7H6YF","no","https://ouralus.com/certificates/nad-plus/"
+"tesamorln","Tesamorelin","10","9.82","-0.18","-1.8","under","","Janoshik","85191","2025-10-30","7QP6JH56B1AJ","no","https://ouralus.com/certificates/tesamorln/"
+"semax","Semax","5","5.07","0.07","1.4","over","","Janoshik","165277","2026-05-28","LI1FR3Y5KSVB","no","https://ouralus.com/certificates/semax/"
+"mots-c","MOTS-c","10","10.21","0.21","2.1","over","","Janoshik","124451","2026-03-25","X9QFDRJ85UYG","no","https://ouralus.com/certificates/mots-c/"
+"ss-31","SS-31","10","10.31","0.31","3.1","over","","Janoshik","93612","2025-12-15","XLC46CAH4U1N","no","https://ouralus.com/certificates/ss-31/"
+"mt2","MT2","10","10.34","0.34","3.4","over","","Janoshik","85194","2025-10-30","6LU1A2YM9MN3","no","https://ouralus.com/certificates/mt2/"
+"bpc-157","BPC-157","20","21.33","1.33","6.7","over","","Janoshik","93604","2025-12-15","RMAIPH836PXJ","no","https://ouralus.com/certificates/bpc-157/"
+"kpv","KPV","10","10.7","0.7","7","over","","Janoshik","215320","2026-07-31","NF2W9KQY4UQP","no","https://ouralus.com/certificates/kpv/"
+"epitalon","Epitalon","10","10.73","0.73","7.3","over","","Janoshik","99782","2026-01-19","4371ZNKCLG9H","no","https://ouralus.com/certificates/epitalon/"
+"mots-c-20mg","MOTS-c 20 mg","20","21.93","1.93","9.7","over","","Janoshik","165287","2026-05-28","7YZ1RD26WYGQ","no","https://ouralus.com/certificates/mots-c-20mg/"
+"ipamorelin","Ipamorelin","5","5.49","0.49","9.8","over","","Janoshik","215323","2026-07-31","JYMNZ4YKPT5X","no","https://ouralus.com/certificates/ipamorelin/"
+"tb-500","TB-500","10","11.02","1.02","10.2","over","","Janoshik","92009","2025-12-08","PDXV8UJEL1G4","no","https://ouralus.com/certificates/tb-500/"
+"ort-3-30mg","ORT-3 30 mg","30","33.85","3.85","12.8","over","","Janoshik","216067","2026-09-01","6AVJASZ1KYQT","no","https://ouralus.com/certificates/ort-3-30mg/"
+"dsip","DSIP","15","17.23","2.23","14.9","over","","Janoshik","93611","2025-12-15","J45JV29LS6II","no","https://ouralus.com/certificates/dsip/"
+"ort-3-10mg","ORT-3 10 mg","10","11.53","1.53","15.3","over","","Janoshik","86681","2025-11-07","SKYPD9CJHB21","no","https://ouralus.com/certificates/ort-3-10mg/"
+"ipamorelin-10mg","Ipamorelin 10 mg","10","11.53","1.53","15.3","over","","Janoshik","86679","2025-11-07","T9U1LKB242MK","no","https://ouralus.com/certificates/ipamorelin-10mg/"
+"cjc-ipa","CJC/IPA","10","11.71","1.71","17.1","over","A blend. The report measures each component separately: CJC-1295 (mod GRF 1-29) 6.34 mg; Ipamorelin 5.37 mg.","Janoshik","89881","2025-11-25","AWKK8Y5EIR1V","no","https://ouralus.com/certificates/cjc-ipa/"
+"foxo-4-dri","Foxo-4-DRI","5","6.69","1.69","33.8","over","","Janoshik","86757","2025-11-10","NZVARFV3XP8Z","no","https://ouralus.com/certificates/foxo-4-dri/"
+"bacteriostatic-water-2ml","Ouralus H2O 3 ml","","","","","","The report states a concentration (milligrams per millilitre), not a quantity per vial, so there is no label milligram figure to compare it against.","","","","","yes","https://ouralus.com/certificates/bacteriostatic-water-2ml/"
+"bacteriostatic-water-10ml","Ouralus H2O 10 ml","","","","","","The report states a concentration (milligrams per millilitre), not a quantity per vial, so there is no label milligram figure to compare it against.","","","","","yes","https://ouralus.com/certificates/bacteriostatic-water-10ml/"
